@@ -1,0 +1,20 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.nav-item:hover{
+    transition: 400ms;
+    transform: scale(1.2);
+}
+.home{
+    width: 50%;
+}
+.img {
+    max-width: 100%;
+    height: auto;
+
+}
+.about{
+    display: block;
+}
